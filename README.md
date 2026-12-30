@@ -1,4 +1,4 @@
-# Sonora 🎧
+# Estudo de algoritmo musical com Machine Learning
 
 Player de música em Python que **aprende o seu gosto**. Quanto mais você ouve e curte uma música, mais ela aparece. Pulou logo no começo, aparece menos.
 
