@@ -57,7 +57,6 @@ A capa, o título e o artista são lidos das tags do MP3, quando existirem.
 
 - Com poucas músicas ouvidas, o modelo ainda não tem dados para aprender muita coisa.
 - A árvore é bem simples (profundidade 1) e usa só a fração ouvida como característica.
-- Ainda não existe a opção de descurtir.
 - Interface pensada para Windows (fontes Segoe UI).
 
 ## Tecnologias
